@@ -10,3 +10,14 @@ I build robots that see and think: ROS2, computer vision (YOLO), embedded C/C++ 
 </p>
 
 📫 **Feel free to reach out:** [lachlan.dimovski02@gmail.com](mailto:lachlan.dimovski02@gmail.com). I usually reply within a day or two.
+
+## Public work
+**Robotics**
+- [Automated-Mushroom-Management-Operation-](https://github.com/LachlanDimovski/Automated-Mushroom-Management-Operation-): AMMO, a quadcopter and rover fleet that finds and removes invasive mushrooms in simulation. ROS 2, Nav2, Gazebo, YOLO. Team project, 41068 Robotics Studio 1.
+
+**Forks I have built on**
+- [Forest3D](https://github.com/LachlanDimovski/Forest3D): realistic forest worlds for Gazebo, made from Blender assets.
+- [m-explore-ros2](https://github.com/LachlanDimovski/m-explore-ros2): explore_lite frontier exploration, ported to ROS 2.
+- [41059-MDFS-Rover](https://github.com/LachlanDimovski/41059-MDFS-Rover): servo actuation changes for pickup and deposit, 41059.
+
+My current work, including my engineering capstone, is in private repositories.
